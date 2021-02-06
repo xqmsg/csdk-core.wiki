@@ -1,1 +1,1 @@
-Welcome to the csdk-core wiki!
+Welcome to the XQ csdk-core wiki!
